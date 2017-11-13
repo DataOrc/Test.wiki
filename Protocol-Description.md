@@ -10,7 +10,7 @@ The device is not designed to float
 
 ### Request version information
 
-> Be the best coder ever
+Be the best coder ever
 
 * **Command**: Get Version
 * **Version**: `5.3+`
