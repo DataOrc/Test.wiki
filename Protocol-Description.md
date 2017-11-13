@@ -10,6 +10,9 @@ Send commands and you will get a response.
 
 ### Request version information
 Command: Get Version
+
 Supported versions: `5.3+`
+
 Bytes: `FB FE 00 00`
+
 Description: Very good command!
