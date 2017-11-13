@@ -15,6 +15,8 @@ The device is not designed to float
 * **Command**: Get Version
 * **Version**: `5.3+`
 * **Bytes**: `FB FE 00 00`
+* **Response**: 68 25 FB
+* **Broadcast**: FF FF FF FF 'OK'
 
 **Description**: Very good command!
 
