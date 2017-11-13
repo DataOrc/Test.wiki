@@ -13,9 +13,7 @@ The device is not designed to float
 > Be the best coder ever
 
 **Command**: Get Version
-
 **Supported versions**: `5.3+`
-
 **Bytes**: `FB FE 00 00`
 
 **Description**: Very good command!
