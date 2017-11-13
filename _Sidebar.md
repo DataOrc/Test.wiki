@@ -1,1 +1,0 @@
-Sidebar - where is it?
