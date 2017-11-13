@@ -6,7 +6,7 @@ The device is not designed to float
 
 ## Device Protocol
 
-Send commands and you will get a response.
+Send commands and > you will get a response.
 
 ### Request version information
 **Command**: Get Version
