@@ -9,6 +9,9 @@ The device is not designed to float
 Send commands and > you will get a response.
 
 ### Request version information
+
+> Be the best coder ever
+
 **Command**: Get Version
 
 **Supported versions**: `5.3+`
