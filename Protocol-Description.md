@@ -17,4 +17,7 @@ Send commands and you will get a response.
 
 **Description**: Very good command!
 
+* Data 1
+* Data 2
+* Data 3
 
